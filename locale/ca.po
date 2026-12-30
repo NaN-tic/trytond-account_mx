@@ -1,0 +1,28 @@
+#
+msgid ""
+msgstr "Content-Type: text/plain; charset=utf-8\n"
+
+msgctxt "field:account.configuration,account_client_tax_paid:"
+msgid "Client Tax Paid Account"
+msgstr "Compte d'impostos pagats per clients"
+
+msgctxt "field:account.configuration,account_move_tax_journal:"
+msgid "Account Move Tax Journal"
+msgstr "Diari d'assentaments d'impostos"
+
+msgctxt "field:account.configuration,account_supplier_tax_paid:"
+msgid "Supplier Tax Paid Account"
+msgstr "Compte d'impostos pagats a proveïdors"
+
+msgctxt "model:ir.message,text:msg_missing_account_move_tax_configuration"
+msgid ""
+"In order to properly set the account move of paid taxes, a client account, "
+"supplier account and tax journal must be set under account configuration"
+msgstr ""
+"Per establir correctament l'assentament d'impostos pagats, s'ha de "
+"configurar un compte de client, compte de proveïdor i diari d'impostos en la"
+" configuració de comptabilitat."
+
+msgctxt "view:account.configuration:"
+msgid "Account move tax"
+msgstr "Impost de l’assentament"
